@@ -1,0 +1,2 @@
+CREATE DATABASE studentdb;
+DROP DATABASE IF EXISTS studentdb;
